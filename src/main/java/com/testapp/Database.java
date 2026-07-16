@@ -12,6 +12,7 @@ public class Database {
         return DriverManager.getConnection(DB_URL);
     }
 
+    // TODO: Add more methods for database initialization and management as needed
     public static void init() {
         try (Connection conn = getConnection();
              Statement stmt = conn.createStatement()) {
