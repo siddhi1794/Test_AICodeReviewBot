@@ -24,7 +24,7 @@ public class Database {
                 "owner_id INTEGER)"
             );
         } catch (SQLException e) {
-            throw new RuntimeException("Failed to initialize database", e);
+            throw new RuntimeException("Failed to initialize database ", e);
         }
     }
 }
